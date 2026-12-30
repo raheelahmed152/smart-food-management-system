@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+food_waste.db
+benchmarks.csv
+performance_chart.png
